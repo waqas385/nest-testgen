@@ -1,6 +1,6 @@
 {
   "name": "@waqas385/nestjs-testgen",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "NestJS e2e test generator CLI: scaffold Jest + Supertest API tests from controllers and DTOs, with optional Jest wiring and CI-friendly output.",
   "author": "waqas385 <waqas385@gmail.com>",
   "homepage": "https://github.com/waqas385/nest-testgen#readme",
