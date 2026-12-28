@@ -2,7 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import { execSync } from 'child_process';
 import readline from 'readline';
-import { sync as globSync } from 'glob';
+import { globSync } from 'glob';
 import { Project, SourceFile, ClassDeclaration, SyntaxKind, Type, Node } from 'ts-morph';
 
 interface GenerateOptions {
